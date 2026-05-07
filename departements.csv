@@ -1,0 +1,9 @@
+id_departement,nom_departement,manager,budget
+1,Ressources Humaines,Sophie Martin,500000
+2,Finance,Jean Dupont,800000
+3,Marketing,Claire Bernard,600000
+4,IT,Thomas Leroy,1200000
+5,Ventes,Luc Moreau,900000
+6,Logistique,Paul Laurent,550000
+7,Service Client,Marie Dubois,450000
+8,Recherche & Développement,Antoine Petit,1500000

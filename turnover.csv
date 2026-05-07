@@ -1,0 +1,31 @@
+id_depart,id_employe,date_depart,type_depart,anciente
+1,29,2020-12-21,Fin de contrat,3
+2,7,2020-09-15,Retraite,1
+3,71,2025-08-22,Licenciement,3
+4,63,2025-08-06,Retraite,3
+5,58,2029-01-23,Fin de contrat,5
+6,36,2019-09-10,Retraite,2
+7,27,2023-05-20,Démission,1
+8,140,2021-01-31,Démission,2
+9,23,2020-09-07,Licenciement,4
+10,109,2025-12-10,Retraite,1
+11,9,2022-09-22,Retraite,5
+12,8,2019-12-21,Retraite,3
+13,24,2024-09-20,Retraite,2
+14,56,2029-04-19,Licenciement,5
+15,60,2024-09-22,Fin de contrat,5
+16,130,2025-01-22,Licenciement,2
+17,149,2024-11-19,Fin de contrat,5
+18,51,2022-06-08,Fin de contrat,1
+19,108,2025-11-10,Fin de contrat,5
+20,57,2023-11-20,Retraite,4
+21,115,2018-10-23,Licenciement,1
+22,72,2020-04-24,Fin de contrat,2
+23,2,2018-08-24,Démission,2
+24,98,2024-08-11,Fin de contrat,4
+25,104,2022-06-09,Licenciement,2
+26,21,2018-11-02,Retraite,2
+27,90,2021-02-26,Démission,0
+28,55,2022-07-29,Fin de contrat,1
+29,44,2020-09-28,Retraite,2
+30,145,2019-04-29,Licenciement,2
